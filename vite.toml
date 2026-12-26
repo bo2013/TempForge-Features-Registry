@@ -1,0 +1,11 @@
+[feature]
+version = "8.4.6"
+schema_version = 1
+author = "boo2013"
+
+[pm.npm]
+vite = "v:8.4.6"
+
+[[conditions]]
+if = "features.has('typescript')"
+pm.npm.typescript = "a"
