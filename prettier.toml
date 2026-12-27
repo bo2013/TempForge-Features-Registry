@@ -1,0 +1,8 @@
+[feature]
+version = "3.10.3"
+release = 1
+schema_version = 1
+author = "boo2013"
+
+[pm.npm]
+prettier = "v:3.10.3"
