@@ -1,0 +1,8 @@
+[feature]
+version = "5.1.2"
+release = 1
+schema_version = 1
+author = "boo2013"
+
+[pm.npm]
+vitest = "v:5.1.2"
