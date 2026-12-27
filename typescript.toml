@@ -1,0 +1,8 @@
+[feature]
+version = "7.1.2"
+release = 1
+schema_version = 1
+author = "boo2013"
+
+[pm.npm]
+typescript = "v:7.1.2"
