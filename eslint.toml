@@ -1,0 +1,8 @@
+[feature]
+version = "10.17.0"
+release = 1
+schema_version = 1
+author = "boo2013"
+
+[pm.npm]
+eslint = "v:10.17.0"
