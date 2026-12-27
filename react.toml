@@ -1,0 +1,14 @@
+[feature]
+version = "19.3.1"
+release = 1
+schema_version = 1
+author = "boo2013"
+
+[pm.npm]
+react = "v:19.3.1"
+react-dom = "v:19.3.1"
+
+[[conditions]]
+if = "features.has('typescript')"
+pm.npm."@types/react" = "a"
+pm.npm."@types/react-dom" = "a"
