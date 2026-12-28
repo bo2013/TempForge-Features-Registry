@@ -7,5 +7,5 @@ author = "boo2013"
 vite = "v:8.4.6"
 
 [[conditions]]
-if = "features.has('typescript')"
+condition = "features.has('typescript')"
 pm.npm.typescript = "a"
