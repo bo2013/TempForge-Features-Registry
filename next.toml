@@ -10,7 +10,7 @@ react = "a"
 react-dom = "a"
 
 [[conditions]]
-if = "features.has('typescript')"
+condition = "features.has('typescript')"
 pm.npm."@types/node" = "a"
 pm.npm."@types/react" = "a"
 pm.npm."@types/react-dom" = "a"
