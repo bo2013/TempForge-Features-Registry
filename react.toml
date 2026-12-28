@@ -9,6 +9,6 @@ react = "v:19.3.1"
 react-dom = "v:19.3.1"
 
 [[conditions]]
-if = "features.has('typescript')"
+condition = "features.has('typescript')"
 pm.npm."@types/react" = "a"
 pm.npm."@types/react-dom" = "a"
