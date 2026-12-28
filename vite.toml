@@ -1,4 +1,5 @@
 schema_version = 1
+type = "feature"
 
 [feature]
 version = "8.4.6"
