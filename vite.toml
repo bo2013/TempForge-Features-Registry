@@ -1,6 +1,7 @@
+schema_version = 1
+
 [feature]
 version = "8.4.6"
-schema_version = 1
 release = 1
 author = "boo2013"
 
